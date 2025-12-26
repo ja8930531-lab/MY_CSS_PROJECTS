@@ -1,0 +1,1177 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+.hero-section {
+    background-image: url("https://cdn.prod.website-files.com/67607873c1f6b4b02336520c/67bb466f616ced24c20a085a_bienesHero-p-800.webp");
+    height: 95vh;
+    background-size: cover;
+    margin: 18px;
+    border-radius: 23px;
+    background-position: center;
+
+}
+
+.navbar-section {
+    padding: 13px 80px 0px 80px;
+    max-width: 80vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f2f3f4;
+    height: 10vh; 
+    border-radius: 50px;
+    align-items: center;  
+    padding-left: 30px;
+    padding-right: 10px;
+    margin-left: -35px;
+    position: fixed;
+    width: 82vw;
+    
+}
+
+#nav-cta {
+    background-color: black;
+    color: white;
+    padding: 15px 25px 15px 25px;
+    border-radius: 50px;
+    font-size: medium;
+    cursor: pointer;
+    
+} 
+
+#nav-cta:hover{
+    background-color: white;
+    color: black;
+}
+
+#nav-link {
+    display: flex;
+    gap: 50px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-content {
+    display: flex;
+    align-items: end;
+    justify-content: space-around;
+    height: 80vh;
+    color: white;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: -.019em;
+}
+
+#hero-content-left{
+    width: 40%;
+    
+    
+}
+
+#hero-content-left h1{
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    padding-left: 35px;
+
+}
+
+#hero-content-left h3{
+    padding-bottom: 22px;
+    padding-left: 25px;
+    font-family: Arial, sans-serif;
+    font-weight: lighter;
+    font-size: 15px;
+    letter-spacing: -.019em;
+    line-height: 1.1;
+}
+
+#hero-content-right{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: -15px;
+    
+}
+
+#hero-content-right h1{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    padding-right: 40px;
+}
+
+#hero-content-right h5{
+    font-size: 15px;
+    padding-top: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+.about-section-top {
+    text-align: center;
+
+}
+
+.about-section-top h5{
+    padding-top: 100px;
+    padding-bottom: 25px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: .15em;
+    line-height: 1.166;
+  
+}
+
+.about-section-top h1{
+    padding-left: 65px;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: -.019em;
+    line-height: 1.166;
+    font-weight: lighter;
+    width: 89vw;
+}
+
+#about-section-middle {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 100px;
+    font-size: 30px;
+    
+}
+
+.about-section-bottom {
+    text-align: center;
+    
+}
+
+.about-section-bottom h5 {
+    padding-top: 200px;
+    padding-bottom: 30px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+.about-section-bottom h1 {
+    padding-bottom: 30px;
+    font-size: 50px;
+    width: 1300px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#about-cta {
+    background-color: black;
+    color: white;
+    padding: 15px 25px 15px 25px;
+    border-radius: 50px;
+    font-size: medium;
+    cursor: pointer;
+}
+
+#about-cta:hover {
+    background-color: white;
+    color: black;
+}
+
+div.body-section-content-1 {
+    margin: 85px;
+
+
+}
+
+#image-left {
+    width: 40vw;
+    height: 370px;
+    background-color: grey;
+    margin-left: 7px;
+    padding-right: 10px;
+    margin-bottom: 10px;
+    background-image: url("https://cdn.prod.website-files.com/67607873c1f6b4b023365231/6763eada1ece624fd646063b_Frame%201000002485-p-800.webp");
+    background-size: cover;
+    border-radius: 30px;
+    float: left;
+
+}
+
+#image-right {
+    width: 40vw;
+    height: 370px;
+    background-color: grey; 
+    margin-right: 7px;
+    padding-left: 30px;
+    background-image: url("https://cdn.prod.website-files.com/67607873c1f6b4b023365231/6763eea1c2fde38e2d7ee201_Frame%201000002526-p-800.webp");
+    background-size: cover;
+    border-radius: 30px;
+    float: right;
+}
+
+.image-content {
+    display: flex;
+    margin-top: 500px;
+    justify-content: space-between;
+    
+}
+
+#image-content-1 h2 {
+    padding-left: 95px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+
+}
+
+#image-content-1 h4 {
+    padding-left: 95px;
+    padding-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#image-content-2 h2 {
+    padding-left: 95px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#image-content-2 h4 {
+    padding-left: 95px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    padding-top: 20px;
+    width: 70%;
+}  
+
+.body-section-content-2 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#body-content-1 h5 {
+    padding-top: 150px;
+    padding-bottom: 25px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#body-content-1 h1 {
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter; 
+    padding-bottom: 25px;
+}
+
+#body-cta {
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    padding: 15px 30px 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-bottom: 50px;
+}
+
+#body-cta:hover {
+    background-color: white;
+    color: black;
+}
+
+.sellers-card {
+    display: flex;
+    justify-content: space-around;
+    width: 90%;
+    margin-left: 65px;
+}
+
+#sellers-card-1 {
+    width: 27vw;
+    height: 32vh;
+    margin-left: 15px;
+    background-color: whitesmoke;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+#sellers-card-2 {
+    width: 27vw;
+    height: 32vh;
+    margin-left: 5px;
+    margin-right: 5px;
+    background-color: whitesmoke;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+#sellers-card-3 {
+    width: 27vw;
+    height: 32vh;
+    margin-right: 17px;
+    background-color: whitesmoke;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+#img-1 {
+    margin: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+   
+}
+ 
+#img-1 p {
+    padding-top: 30px;
+    width: 26vw;
+
+}
+
+#img-2 {
+    margin: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#img-2 p {
+    padding-top: 30px;
+    width: 22vw; 
+}
+
+#img-3 {
+    margin: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#img-3 p {
+    padding-top: 30px;
+    width: 20vw;
+}
+
+.image-banner {
+    background-image: url("https://cdn.prod.website-files.com/67607873c1f6b4b02336520c/678e954bd74d02e1a74fd6e4_Frame%202147226853-p-800.webp");
+    height: 77vh;
+    background-size: cover;
+    margin: 50px;
+    margin-right: 93.5px;
+    margin-left: 90px;
+    border-radius: 30px;
+}
+
+.Body-banner-section {
+    display: flex;
+    justify-content: space-around;
+}
+
+#Body-banner-content {
+    margin: 220px 400px 0px 92px;
+
+}
+
+#Body-banner-content h5 {
+    padding-bottom: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 14px;
+}
+
+#Body-banner-content h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 50px;
+    width: 40vw;
+    margin-bottom: 20px;
+}
+
+.Body-banner-content {
+    max-width: 45%;
+}
+
+#body-banner {
+    background-image: url("https://cdn.prod.website-files.com/67607873c1f6b4b02336520c/678e954a3f137ae5b8fd8b9a_Rectangle%2028-p-800.webp");
+    background-size: cover;
+    background-position: center;
+    height: 115vh;
+    width: 39vw;
+    margin: 155px 93.5px 0px -400px;
+    border-radius: 30px;
+    padding-left: 50px;
+    max-width: 45%;
+    
+}
+
+.body-content img{
+   margin-top: 45px;
+}
+
+.body-content p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    margin-left: 67px;
+    margin-top: -40px;
+    margin-bottom: 20px;
+    padding-left: -2000px;
+    width: 78%;
+    font-size: 17.5px;
+}
+
+#p-1 {
+    margin-bottom: -20px;
+}
+ 
+#p-2 {
+    margin-bottom: -20px;
+}
+
+#p-3 {
+    margin-bottom: -17px;
+}
+
+#banner-cta {
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    padding: 15px 28px 15px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 60px;
+   
+}
+
+#banner-cta:hover {
+    background-color: white;
+    color: black;
+}
+
+.team-section {
+    background-color: whitesmoke;
+    background-attachment: fixed;
+    height: 167vh;
+    width: 96.5vw;
+    margin: 15px;
+    margin-top: 120px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#card-text {
+    margin: 40px 0px 0px 100px;
+    width: 100vw;
+}
+
+#card-text h5 {
+    padding-bottom: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 14px;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+}
+
+#card-text h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 50px; 
+    width: 170%;
+    padding-bottom: 35px;
+
+}
+
+#card-text p {
+    width: 170%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 17px;
+    padding-bottom: 30px;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+}
+
+#text-cta {
+    background-color: black;
+    color: white;
+    padding: 13px 26px 13px 26px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 17px;
+    margin: 30px 0px 0px 0px; 
+}
+
+#text-cta:hover {
+    background-color: white;
+    color: black;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 280px);
+    grid-auto-rows: 420px;
+    gap: 80px;
+    justify-content: center;
+    margin: 40px 170px;
+    max-width: 60%;
+
+}
+
+
+.team-grid p{
+    color: grey;
+}
+
+.team-grid p:hover{
+    color: white;
+}
+
+    
+#card-bottom-1 {
+    background-color: white;
+    color: black;
+    padding: 10px 50px 20px 20px;
+    margin: 10px -56px 0px -2px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+#card-bottom-1:hover {
+    background-color: black;
+    color: white;
+}
+
+
+#card-bottom-1 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+#card-bottom-1 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 17px;
+    padding-top: 10px; 
+}
+
+#card-bottom-1 svg{
+    background-color: black;
+    color: white;
+    margin-top: -48px;
+    margin-right: -35px;
+    padding: 8px;
+    border-radius: 50px;
+    float: right;
+}
+
+#team-card-1 img{
+    border-radius: 15px;
+}
+
+
+#card-bottom-2 {
+    background-color: white;
+    color: black;
+    padding: 10px 50px 20px 20px;
+    margin: 10px -56px 0px -2px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+#card-bottom-2:hover {
+    background-color: black;
+    color: white;
+}
+
+#card-bottom-2 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+#card-bottom-2 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 17px;
+    padding-top: 10px;
+
+}
+
+#card-bottom-2 svg{    
+    background-color: black;
+    color: white;
+    margin-top: -48px;
+    margin-right: -35px;
+    padding: 8px;
+    border-radius: 50px;
+    float: right;
+}
+
+#team-card-2 img{
+    border-radius: 15px;
+}
+
+#card-bottom-3 {
+    background-color: white;
+    color: black;
+    padding: 10px 50px 20px 20px;
+    margin: 10px -55px 0px -2px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+#card-bottom-3:hover {
+    background-color: black;
+    color: white;
+}
+
+#card-bottom-3 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+#card-bottom-3 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 17px;
+    padding-top: 10px; 
+}
+
+#card-bottom-3 svg{    
+    background-color: black;
+    color: white;
+    margin-top: -48px;
+    margin-right: -35px;
+    padding: 8px;
+    border-radius: 50px;
+    float: right;
+}
+
+#team-card-3 img{
+    border-radius: 15px;
+}
+
+#card-bottom-4 {
+    background-color: white;
+    color: black;
+    padding: 10px 50px 23px 20px;
+    margin: 10px -55px 0px -2px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+#card-bottom-4:hover {
+    background-color: black;
+    color: white;
+}
+
+#card-bottom-4 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+#card-bottom-4 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 17px;
+    padding-top: 10px; 
+}
+
+#card-bottom-4 svg{    
+    background-color: black;
+    color: white;
+    margin-top: -48px;
+    margin-right: -35px;
+    padding: 8px;
+    border-radius: 50px;
+    float: right;
+}
+
+#team-card-4 img{
+    border-radius: 15px;
+}
+
+.testimonials-section {
+    text-align: center;
+    margin-top: 150px;
+}
+
+#section-title h5{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+    padding-bottom: 25px;
+}
+
+#section-title h1{
+    font-size: 49px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter; 
+    letter-spacing: -.010em;
+    line-height: 1.4;
+    padding-bottom: 26px;
+}
+
+#section-title p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 17px;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+}
+
+.reviews {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 70px;
+
+}
+
+#review-card-1 {
+    background-color: var(--bg-color--bg-primary);
+    height: 63vh;
+    width: 27vw;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    margin-left: 78px;
+}
+
+#review-card-1 p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+    padding: 23px 15px 0px 15px;
+}
+
+#review-card-1 img{
+    padding: 200px 0px 0px 25px;
+}
+
+#card-name-1 {
+    margin: -60px 0px 0px 110px;
+}
+
+#card-name-1 h3{
+    padding-bottom: 12px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#card-name-1 h5{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#review-card-2 {
+    background-color: rgb(240, 240, 240);
+    height: 63vh;
+    width: 27vw;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+
+#review-card-2 p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+    padding: 23px 20px 0px 20px;
+}
+
+#review-card-2 img{
+    padding: 145px 0px 0px 25px;
+}
+
+#card-name-2 {
+    margin: -60px 0px 0px 110px;
+}
+
+#card-name-2 h3{
+    padding-bottom: 12px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#card-name-2 h5{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#review-card-3 {
+    background-color: black;
+    height: 63vh;
+    width: 27vw;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    margin-right: 82px;
+}
+
+#review-card-3 p{
+    color: white;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+    padding: 23px 20px 0px 20px;
+}
+
+#review-card-3 img{
+    padding: 200px 0px 0px 25px;
+}
+
+#card-name-3 {
+    margin: -60px 0px 0px 110px;
+}
+
+#card-name-3 h3{
+    color: white;
+    padding-bottom: 12px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#card-name-3 h5{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+.cta-section {
+    background-image: url("https://cdn.prod.website-files.com/67607873c1f6b4b02336520c/676482aafa104ac991b60e94_Frame%201000002460.webp");
+    height: 95vh;
+    background-size: cover;
+    margin: 18px;
+    margin-top: 135px;
+    border-radius: 23px;
+    background-position: center;
+
+}
+
+.cta-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#cta-content-top h1{
+    color: white;
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    width: 62%;
+    padding: 77px 15px 0px 0px;
+}
+
+#cta-content-middle button{
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    padding: 13px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 100px;
+}
+
+#cta-content-middle button:hover{
+    background-color: white;
+    color: black;
+}
+
+#cta-content-bottom {
+    display: flex;
+    color: white;
+    gap: 300px;
+    margin-top: 60px;
+}
+
+#cta-content-left h1{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#cta-content-left h5{
+    font-size: 15px;
+    padding-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#cta-content-middle h1{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#cta-content-middle h5{
+    font-size: 15px;
+    padding: 20px 0px 0px 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter; 
+
+}
+
+#cta-content-right h1{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+#cta-content-right h5{
+    font-size: 15px;
+    padding: 20px 0px 0px 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+
+.sellers-section {
+    display: flex;
+    justify-content: space-between;
+    margin: 140px 90px 0px 90px;
+
+}
+
+#content-left-top h5{
+    padding-bottom: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 14px;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+}
+
+#content-left-top h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 50px; 
+}
+
+#content-left-top p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    font-size: 17px;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+    width: 65%;
+    padding-top: 30px;
+    padding-bottom: 300px;
+    color: grey;
+}
+
+
+.content-left-bottom {
+    margin-top: -40px;
+    
+}
+
+.icon {
+    margin-bottom: 32px;
+}
+
+#contact-item p{
+    margin-left: 60px;
+    margin-top: -35px;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+}
+
+#sellers-content-right {
+    background-color: black;
+    height: 97vh; 
+    width: 43vw;
+    border-radius: 30px;
+    margin-bottom: 100px;
+}
+
+form {
+    padding: 25px 0px 0px 25px;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4;
+    color: white; 
+}
+
+.form-input input{
+    width: 92.5%;
+    padding: 10px 10px 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: black;
+    margin-bottom: 20px;
+    margin-top: 11px;
+}
+
+.message-input input{
+    width: 89.7%;
+    padding: 70px 0px 70px 30px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: black;
+    margin-bottom: 20px;
+    margin-top: 11px;
+}
+
+.sellers-cta button{
+    background-color: white;
+    padding: 19px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.sellers-cta button:hover{
+    background-color: whitesmoke;
+}
+
+.footer-bg {
+    background-color: black;
+    height: 85vh;
+    background-size: cover;
+    margin: 18px;
+    margin-top: 135px;
+    border-radius: 23px;
+    background-position: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    padding-top: 80px;
+    color: white;
+}
+
+.footer-content-top {
+    display: flex;
+    justify-content: space-around;
+    width: 83vw;
+}
+
+#text {
+    width: 20%;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+}
+
+#text img{
+    margin-top: 30px;
+    margin-left: 10px;
+    color: black;
+    background-color: white;
+    padding: 15px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#home a{
+    display: block;
+    padding-bottom: 23px;
+    padding-left: 105px;
+    color: grey;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4
+}
+
+#home a:hover{
+    color: white;
+}
+
+#service a{
+    display: block;
+    padding-bottom: 23px;
+    padding-left: 105px;
+    color: grey;
+    text-decoration: none; 
+    cursor: pointer;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4
+}
+
+#service a:hover{
+    color: white;
+}
+
+#contact a{
+    display: block;
+    padding-bottom: 23px;
+    padding-left: 105px;
+    color: grey;
+    text-decoration: none; 
+    cursor: pointer;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4
+}
+
+#contact a:hover{
+    color: white;
+}
+
+#contact-info a{
+    display: block;
+    padding-bottom: 23px;
+    padding-left: 105px;
+    color: grey;
+    text-decoration: none; 
+    cursor: pointer;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    letter-spacing: -.010em;
+    line-height: 1.4
+}
+
+#contact-info a:hover{
+    color: white;
+}
+
+.footer-content-bottom {
+    padding-left: 60px;
+
+}
+
